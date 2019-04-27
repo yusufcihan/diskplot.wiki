@@ -18,5 +18,6 @@ You can;
 * give a name to your plots.
 * set a virtual size to your plots. 
 
+### About setting a limit to plots
 **WARNING:**
 Setting size to plot won't prevent you to exceed the limit. If you set the size to your plots, you will see a progress bar in plots screen. So you can track how many spaces you are used in this plot. 
