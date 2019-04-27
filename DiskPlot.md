@@ -19,5 +19,4 @@ You can;
 * set a virtual size to your plots. 
 
 ### About setting a limit to plots
-**WARNING:**
-Setting size to plot won't prevent you to exceed the limit. If you set the size to your plots, you will see a progress bar in plots screen. So you can track how many spaces you are used in this plot. 
+Setting the limit to plot won't prevent you to exceed the limit. If you set the limit to your plots, you will see a progress bar in plots screen. So you can track how many spaces you are used in this plot. If you don't add any limit, you won't see any progress bar in plots since the plot already has infinite space.
