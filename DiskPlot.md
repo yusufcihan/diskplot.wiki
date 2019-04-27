@@ -20,3 +20,9 @@ You can;
 
 ### About setting a limit to plots
 Setting the limit to plot won't prevent you to exceed the limit. If you set the limit to your plots, you will see a progress bar in plots screen. So you can track how many spaces you are used in this plot. If you don't add any limit, you won't see any progress bar in plots since the plot already has infinite space.
+
+## Managing a plot
+You can delete and edit plot by clicking the settings icon next to the "OPEN" button. A new window will appear, so you can manage your plot there.
+
+### Deleting a plot
+Deleting a plot will DELETE ALL FILES in the selected plot. Please backup your files before deleting.
