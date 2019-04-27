@@ -3,4 +3,20 @@ DiskPlot allows you to create plots in your disk. With plots, you can organize y
 ## Prepare your disk
 In [Releases tab](https://github.com/yusufcihan/diskplot/releases) download the latest version of DiskPlot. You can download the standalone version, **but downloading the setup file and installing on disk is strongly recommended.**
 
-If you installed DiskPlot with setup file, you will see a **DiskPlot Launcher** shortcut. You can start DiskPlot by clicking the shortcut. After you run DiskPlot once, all required files will be created automatically.
+* If you installed DiskPlot with setup file, you will see a **DiskPlot Launcher** shortcut. You can start DiskPlot by clicking the shortcut. 
+* If you selected standalone version, you need to open DiskPlot manually by clicking _diskplot.exe_ in files.
+
+## Run DiskPlot
+After you run DiskPlot once, all required files will be created automatically. If you didn't get any error, this means everything is working!<br>
+_If you found a bug, don't forget the report in [issues.](https://github.com/yusufcihan/diskplot/issues)_
+
+## Creating a plot
+You will see a blank window which shows only free space and used space on your disk. You can add plots by clicking the + (plus) button. 
+
+You can;
+* attach an icon to your plots.
+* give a name to your plots.
+* set a virtual size to your plots. 
+
+**WARNING:**
+Setting size to plot won't prevent you to exceed the limit. If you set the size to your plots, you will see a progress bar in plots screen. So you can track how many spaces you are used in this plot. 
